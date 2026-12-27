@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "name": "Merel",
+    "category": "Tuinvogels"
+  },
+  {
+    "id": 2,
+    "name": "Zanglijster",
+    "category": "Tuinvogels"
+  },
+  {
+    "id": 3,
+    "name": "Roodborst",
+    "category": "Tuinvogels"
+  },
+  {
+    "id": 4,
+    "name": "Koolmees",
+    "category": "Tuinvogels"
+  },
+  {
+    "id": 5,
+    "name": "Pimpelmees",
+    "category": "Tuinvogels"
+  },
+  {
+    "id": 6,
+    "name": "Huismus",
+    "category": "Tuinvogels"
+  },
+  {
+    "id": 7,
+    "name": "Heggenmus",
+    "category": "Tuinvogels"
+  },
+  {
+    "id": 8,
+    "name": "Vink",
+    "category": "Tuinvogels"
+  },
+  {
+    "id": 9,
+    "name": "Groenling",
+    "category": "Tuinvogels"
+  },
+  {
+    "id": 10,
+    "name": "Putter",
+    "category": "Tuinvogels"
+  },
+  {
+    "id": 11,
+    "name": "Winterkoning",
+    "category": "Bos en struweel"
+  },
+  {
+    "id": 12,
+    "name": "zwartkop",
+    "category": "Bos en struweel"
+  },
+  {
+    "id": 13,
+    "name": "Tjiftjaf",
+    "category": "Bos en struweel"
+  },
+  {
+    "id": 14,
+    "name": "Fitis",
+    "category": "Bos en struweel"
+  },
+  {
+    "id": 15,
+    "name": "Grote bonte specht",
+    "category": "Bos en struweel"
+  },
+  {
+    "id": 16,
+    "name": "Groene specht",
+    "category": "Bos en struweel"
+  },
+  {
+    "id": 17,
+    "name": "Boomklever",
+    "category": "Bos en struweel"
+  },
+  {
+    "id": 18,
+    "name": "Boomkruiper",
+    "category": "Bos en struweel"
+  },
+  {
+    "id": 19,
+    "name": "Gaai",
+    "category": "Bos en struweel"
+  },
+  {
+    "id": 20,
+    "name": "Ekster",
+    "category": "Bos en struweel"
+  },
+  {
+    "id": 21,
+    "name": "Kievit",
+    "category": "Weidevogels"
+  },
+  {
+    "id": 22,
+    "name": "Grutto",
+    "category": "Weidevogels"
+  },
+  {
+    "id": 23,
+    "name": "Scholekster",
+    "category": "Weidevogels"
+  },
+  {
+    "id": 24,
+    "name": "Tureluur",
+    "category": "Weidevogels"
+  },
+  {
+    "id": 25,
+    "name": "Wulp",
+    "category": "Weidevogels"
+  },
+  {
+    "id": 26,
+    "name": "Gele kwikstaart",
+    "category": "Weidevogels"
+  },
+  {
+    "id": 27,
+    "name": "Veldleeuwerik",
+    "category": "Weidevogels"
+  },
+  {
+    "id": 28,
+    "name": "Graspieper",
+    "category": "Weidevogels"
+  },
+  {
+    "id": 29,
+    "name": "Wilde eend",
+    "category": "Watervogels"
+  },
+  {
+    "id": 30,
+    "name": "Knobbelzwaan",
+    "category": "Watervogels"
+  },
+  {
+    "id": 31,
+    "name": "Meerkoet",
+    "category": "Watervogels"
+  },
+  {
+    "id": 32,
+    "name": "Waterhoen",
+    "category": "Watervogels"
+  },
+  {
+    "id": 33,
+    "name": "Fuut",
+    "category": "Watervogels"
+  },
+  {
+    "id": 34,
+    "name": "blauwe reiger",
+    "category": "Watervogels"
+  },
+  {
+    "id": 35,
+    "name": "Aalscholver",
+    "category": "Watervogels"
+  },
+  {
+    "id": 36,
+    "name": "Kokmeeuw",
+    "category": "Watervogels"
+  },
+  {
+    "id": 37,
+    "name": "Visdief",
+    "category": "Watervogels"
+  },
+  {
+    "id": 38,
+    "name": "Buizerd",
+    "category": "Roofvogels en uilen"
+  },
+  {
+    "id": 39,
+    "name": "Torenvalk",
+    "category": "Roofvogels en uilen"
+  },
+  {
+    "id": 40,
+    "name": "Sperwer",
+    "category": "Roofvogels en uilen"
+  },
+  {
+    "id": 41,
+    "name": "Bosuil",
+    "category": "Roofvogels en uilen"
+  },
+  {
+    "id": 42,
+    "name": "Ransuil",
+    "category": "Roofvogels en uilen"
+  },
+  {
+    "id": 43,
+    "name": "Koekoek",
+    "category": "Overige"
+  },
+  {
+    "id": 44,
+    "name": "Gierzwaluw",
+    "category": "Overige"
+  },
+  {
+    "id": 45,
+    "name": "Boerenzwaluw",
+    "category": "Overige"
+  },
+  {
+    "id": 46,
+    "name": "Huiszwaluw",
+    "category": "Overige"
+  },
+  {
+    "id": 47,
+    "name": "Kauw",
+    "category": "Overige"
+  },
+  {
+    "id": 48,
+    "name": "Spreeuw",
+    "category": "Overige"
+  },
+  {
+    "id": 49,
+    "name": "Nachtegaal",
+    "category": "Overige"
+  },
+  {
+    "id": 50,
+    "name": "IJsvogel",
+    "category": "Overige"
+  }
+]
