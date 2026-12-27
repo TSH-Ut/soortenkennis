@@ -1,0 +1,29 @@
+{
+  "aantal_soorten_met_audio": 51,
+  "aantal_opnames": 82,
+  "zang": 33,
+  "roep": 49,
+  "soorten_zonder_audio": [],
+  "ontbrekende_combinaties": [
+    "15:zang",
+    "20:zang",
+    "26:zang",
+    "29:zang",
+    "30:zang",
+    "31:zang",
+    "32:zang",
+    "33:zang",
+    "34:zang",
+    "35:zang",
+    "36:zang",
+    "37:zang",
+    "38:zang",
+    "39:zang",
+    "40:zang",
+    "43:roep",
+    "46:zang",
+    "47:zang",
+    "50:zang",
+    "51:roep"
+  ]
+}

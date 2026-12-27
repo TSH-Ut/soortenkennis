@@ -44,7 +44,9 @@
   {
     "id": 7,
     "name": "Heggenmus",
-    "category": "Tuinvogels"
+    "category": "Tuinvogels",
+    "scientificName": "Prunella modularis",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/heggenmus"
   },
   {
     "id": 8,
@@ -56,12 +58,16 @@
   {
     "id": 9,
     "name": "Groenling",
-    "category": "Tuinvogels"
+    "category": "Tuinvogels",
+    "scientificName": "Chloris chloris",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/groenling"
   },
   {
     "id": 10,
     "name": "Putter",
-    "category": "Tuinvogels"
+    "category": "Tuinvogels",
+    "scientificName": "Carduelis carduelis",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/putter"
   },
   {
     "id": 11,
@@ -73,42 +79,58 @@
   {
     "id": 12,
     "name": "Zwartkop",
-    "category": "Bos en struweel"
+    "category": "Bos en struweel",
+    "scientificName": "Sylvia atricapilla",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/zwartkop"
   },
   {
     "id": 13,
     "name": "Tjiftjaf",
-    "category": "Bos en struweel"
+    "category": "Bos en struweel",
+    "scientificName": "Phylloscopus collybita",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/tjiftjaf"
   },
   {
     "id": 14,
     "name": "Fitis",
-    "category": "Bos en struweel"
+    "category": "Bos en struweel",
+    "scientificName": "Phylloscopus trochilus",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/fitis"
   },
   {
     "id": 15,
     "name": "Grote bonte specht",
-    "category": "Bos en struweel"
+    "category": "Bos en struweel",
+    "scientificName": "Dendrocopos major",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/grote-bonte-specht"
   },
   {
     "id": 16,
     "name": "Groene specht",
-    "category": "Bos en struweel"
+    "category": "Bos en struweel",
+    "scientificName": "Picus viridis",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/groene-specht"
   },
   {
     "id": 17,
     "name": "Boomklever",
-    "category": "Bos en struweel"
+    "category": "Bos en struweel",
+    "scientificName": "Sitta europaea",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/boomklever"
   },
   {
     "id": 18,
     "name": "Boomkruiper",
-    "category": "Bos en struweel"
+    "category": "Bos en struweel",
+    "scientificName": "Certhia brachydactyla",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/boomkruiper"
   },
   {
     "id": 19,
     "name": "Gaai",
-    "category": "Bos en struweel"
+    "category": "Bos en struweel",
+    "scientificName": "Garrulus glandarius",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/gaai"
   },
   {
     "id": 20,
@@ -120,152 +142,212 @@
   {
     "id": 21,
     "name": "Kievit",
-    "category": "Weidevogels"
+    "category": "Weidevogels",
+    "scientificName": "Vanellus vanellus",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/kievit"
   },
   {
     "id": 22,
     "name": "Grutto",
-    "category": "Weidevogels"
+    "category": "Weidevogels",
+    "scientificName": "Limosa limosa",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/grutto"
   },
   {
     "id": 23,
     "name": "Scholekster",
-    "category": "Weidevogels"
+    "category": "Weidevogels",
+    "scientificName": "Haematopus ostralegus",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/scholekster"
   },
   {
     "id": 24,
     "name": "Tureluur",
-    "category": "Weidevogels"
+    "category": "Weidevogels",
+    "scientificName": "Tringa totanus",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/tureluur"
   },
   {
     "id": 25,
     "name": "Wulp",
-    "category": "Weidevogels"
+    "category": "Weidevogels",
+    "scientificName": "Numenius arquata",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/wulp"
   },
   {
     "id": 26,
     "name": "Gele kwikstaart",
-    "category": "Weidevogels"
+    "category": "Weidevogels",
+    "scientificName": "Motacilla flava",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/gele-kwikstaart"
   },
   {
     "id": 27,
     "name": "Veldleeuwerik",
-    "category": "Weidevogels"
+    "category": "Weidevogels",
+    "scientificName": "Alauda arvensis",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/veldleeuwerik"
   },
   {
     "id": 28,
     "name": "Graspieper",
-    "category": "Weidevogels"
+    "category": "Weidevogels",
+    "scientificName": "Anthus pratensis",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/graspieper"
   },
   {
     "id": 29,
     "name": "Wilde eend",
-    "category": "Watervogels"
+    "category": "Watervogels",
+    "scientificName": "Anas platyrhynchos",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/wilde-eend"
   },
   {
     "id": 30,
     "name": "Knobbelzwaan",
-    "category": "Watervogels"
+    "category": "Watervogels",
+    "scientificName": "Cygnus olor",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/knobbelzwaan"
   },
   {
     "id": 31,
     "name": "Meerkoet",
-    "category": "Watervogels"
+    "category": "Watervogels",
+    "scientificName": "Fulica atra",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/meerkoet"
   },
   {
     "id": 32,
     "name": "Waterhoen",
-    "category": "Watervogels"
+    "category": "Watervogels",
+    "scientificName": "Gallinula chloropus",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/waterhoen"
   },
   {
     "id": 33,
     "name": "Fuut",
-    "category": "Watervogels"
+    "category": "Watervogels",
+    "scientificName": "Podiceps cristatus",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/fuut"
   },
   {
     "id": 34,
     "name": "Blauwe reiger",
-    "category": "Watervogels"
+    "category": "Watervogels",
+    "scientificName": "Ardea cinerea",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/blauwe-reiger"
   },
   {
     "id": 35,
     "name": "Aalscholver",
-    "category": "Watervogels"
+    "category": "Watervogels",
+    "scientificName": "Phalacrocorax carbo",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/aalscholver"
   },
   {
     "id": 36,
     "name": "Kokmeeuw",
-    "category": "Watervogels"
+    "category": "Watervogels",
+    "scientificName": "Chroicocephalus ridibundus",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/kokmeeuw"
   },
   {
     "id": 37,
     "name": "Visdief",
-    "category": "Watervogels"
+    "category": "Watervogels",
+    "scientificName": "Sterna hirundo",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/visdief"
   },
   {
     "id": 38,
     "name": "Buizerd",
-    "category": "Roofvogels en uilen"
+    "category": "Roofvogels en uilen",
+    "scientificName": "Buteo buteo",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/buizerd"
   },
   {
     "id": 39,
     "name": "Torenvalk",
-    "category": "Roofvogels en uilen"
+    "category": "Roofvogels en uilen",
+    "scientificName": "Falco tinnunculus",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/torenvalk"
   },
   {
     "id": 40,
     "name": "Sperwer",
-    "category": "Roofvogels en uilen"
+    "category": "Roofvogels en uilen",
+    "scientificName": "Accipiter nisus",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/sperwer"
   },
   {
     "id": 41,
     "name": "Bosuil",
-    "category": "Roofvogels en uilen"
+    "category": "Roofvogels en uilen",
+    "scientificName": "Strix aluco",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/bosuil"
   },
   {
     "id": 42,
     "name": "Ransuil",
-    "category": "Roofvogels en uilen"
+    "category": "Roofvogels en uilen",
+    "scientificName": "Asio otus",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/ransuil"
   },
   {
     "id": 43,
     "name": "Koekoek",
-    "category": "Overige"
+    "category": "Overige",
+    "scientificName": "Cuculus canorus",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/koekoek"
   },
   {
     "id": 44,
     "name": "Gierzwaluw",
-    "category": "Overige"
+    "category": "Overige",
+    "scientificName": "Apus apus",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/gierzwaluw"
   },
   {
     "id": 45,
     "name": "Boerenzwaluw",
-    "category": "Overige"
+    "category": "Overige",
+    "scientificName": "Hirundo rustica",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/boerenzwaluw"
   },
   {
     "id": 46,
     "name": "Huiszwaluw",
-    "category": "Overige"
+    "category": "Overige",
+    "scientificName": "Delichon urbicum",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/huiszwaluw"
   },
   {
     "id": 47,
     "name": "Kauw",
-    "category": "Overige"
+    "category": "Overige",
+    "scientificName": "Coloeus monedula",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/kauw"
   },
   {
     "id": 48,
     "name": "Spreeuw",
-    "category": "Overige"
+    "category": "Overige",
+    "scientificName": "Sturnus vulgaris",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/spreeuw"
   },
   {
     "id": 49,
     "name": "Nachtegaal",
-    "category": "Overige"
+    "category": "Overige",
+    "scientificName": "Luscinia megarhynchos",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/nachtegaal"
   },
   {
     "id": 50,
     "name": "IJsvogel",
-    "category": "Overige"
+    "category": "Overige",
+    "scientificName": "Alcedo atthis",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/ijsvogel"
   },
   {
     "id": 51,

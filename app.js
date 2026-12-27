@@ -1,9 +1,9 @@
 "use strict";
-const VERSION = "2.0.0";
+const VERSION = "3.0.0-20261227_170510_613646";
 const $ = id => document.getElementById(id);
 let birds=[], recordings=[], byBird=new Map(), queue=[], idx=0, score=0, selected=false;
 let current=null, questionToken=0, deferredPrompt=null, ready=false;
-let roundType="mixed", roundDifficulty="normal";
+let roundType="both", roundDifficulty="normal";
 const photoCache=new Map();
 
 function loadLocal(key, fallback){
@@ -41,9 +41,19 @@ function vogelLink(b){return b.vogelbescherming||"https://www.vogelbescherming.n
 function shuffle(a){
   const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]];}return b;
 }
-function clipsFor(b,type){return (byBird.get(b.id)||[]).filter(r=>type==="mixed"||r.type===type);}
+function clipsFor(b,type){
+  const clips=byBird.get(b.id)||[];
+  if(type==="both")return clips;
+  if(type==="preferred"){const songs=clips.filter(r=>r.type==="zang");return songs.length?songs:clips.filter(r=>r.type==="roep");}
+  return clips.filter(r=>r.type===type);
+}
+function slotsFor(b,type){
+  const clips=clipsFor(b,type);
+  if(type==="both")return ["zang","roep"].map(t=>shuffle(clips.filter(r=>r.type===t))[0]||null);
+  return [shuffle(clips)[0]||null];
+}
 function eligible(type){return birds.filter(b=>clipsFor(b,type).length);}
-function audioModeLabel(type){return type==="mixed"?"zang en roep":type;}
+function audioModeLabel(type){return type==="both"?"zang én roep per vraag":type==="preferred"?"zang met roep als alternatief":type;}
 function questionSet(mode,type,category){
   let set=eligible(type);
   if(mode==="category")set=set.filter(b=>b.category===category);
@@ -80,33 +90,44 @@ function start(){
   roundType=$("soundMode").value;roundDifficulty=$("difficulty").value;
   const set=questionSet($("mode").value,roundType,$("category").value);
   if(!set.length){refreshHome();return;}
-  queue=shuffle(set).slice(0,10).map(b=>({bird:b,recording:shuffle(clipsFor(b,roundType))[0]}));
+  queue=shuffle(set).slice(0,10).map(b=>({bird:b,slots:slotsFor(b,roundType),active:-1}));
   idx=0;score=0;show("quiz");renderQuestion();
 }
 function formatTime(seconds){if(!Number.isFinite(seconds)||seconds<0)return "0:00";const n=Math.floor(seconds);return Math.floor(n/60)+":"+String(n%60).padStart(2,"0");}
+function controlIds(i){return i===0?["audioTitle","audioStatus","play","replay"]:["audioTitleAlt","audioStatusAlt","playAlt","replayAlt"];}
 function audioButtons(){
-  const a=$("clip"),playing=!a.paused&&!a.ended;
-  $("play").textContent=playing?"❚❚":"▶";$("play").setAttribute("aria-label",playing?"Pauzeren":"Afspelen");
+  if(!current)return;
+  const a=$("clip");
+  for(let i=0;i<current.slots.length;i++){
+    const [title,status,play,replay]=controlIds(i),r=current.slots[i];
+    const playing=!!r&&current.active===i&&!a.paused&&!a.ended;
+    $(play).textContent=playing?"❚❚":"▶";$(play).disabled=!r;$(replay).disabled=!r;
+    $(play).setAttribute("aria-label",(playing?"Pauzeren ":"Afspelen ")+(r?.type||""));
+  }
 }
 function audioTime(){
-  if(!current)return;
-  const a=$("clip"),duration=Number.isFinite(a.duration)?a.duration:current.recording.duur_seconden;
-  $("audioStatus").textContent=formatTime(a.currentTime)+" / "+formatTime(duration);
+  if(!current||current.active<0)return;
+  const a=$("clip"),r=current.slots[current.active],status=controlIds(current.active)[1];
+  const duration=Number.isFinite(a.duration)?a.duration:r.duur_seconden;
+  $(status).textContent=formatTime(a.currentTime)+" / "+formatTime(duration);
 }
-async function toggleAudio(restart=false){
-  if(!current)return;
-  const a=$("clip"),token=questionToken;
-  if(!restart&&!a.paused&&!a.ended){a.pause();return;}
+async function toggleAudio(slot=0,restart=false){
+  if(!current||!current.slots[slot])return;
+  const a=$("clip"),token=questionToken,r=current.slots[slot];
+  const status=controlIds(slot)[1];
+  const same=current.active===slot;
+  if(same&&!restart&&!a.paused&&!a.ended){a.pause();return;}
   try{
-    if(a.error){a.src=current.recording.bestand;a.load();}
-    if(restart||a.ended) a.currentTime=0;
+    if(!same){
+      if(current.active>=0)$(controlIds(current.active)[1]).textContent="Tik op afspelen";
+      a.pause();current.active=slot;a.src=r.bestand;a.load();
+    }else if(a.error){a.src=r.bestand;a.load();}
+    if((restart||a.ended)&&same)a.currentTime=0;
     await a.play();
-    if(token===questionToken){audioTime();audioButtons();$("audioHint").textContent="Je kunt het geluid pauzeren of opnieuw afspelen.";}
+    if(token===questionToken&&current?.active===slot){audioTime();audioButtons();$("audioHint").textContent="Je kunt elk beschikbaar fragment opnieuw afspelen.";}
   }catch{
-    if(token!==questionToken)return;
-    $("audioStatus").textContent="Afspelen niet gelukt";
-    $("audioHint").textContent="Controleer je verbinding en tik opnieuw op afspelen. Je kunt deze vraag overslaan.";
-    audioButtons();
+    if(token!==questionToken||current?.active!==slot)return;
+    $(status).textContent="Afspelen niet gelukt";$("audioHint").textContent="Controleer je verbinding en tik opnieuw op afspelen. Je kunt deze vraag overslaan.";audioButtons();
   }
 }
 function toPlain(s){
@@ -169,13 +190,17 @@ function renderQuestion(){
   questionToken++;const token=questionToken;stopAudio();current=q;selected=false;
   $("counter").textContent="Vraag "+(idx+1)+" / "+queue.length;
   $("progressBar").style.width=(idx/queue.length*100)+"%";
-  $("audioTitle").textContent="Vogelgeluid";
+  $("audioCardAlt").hidden=roundType!=="both";
+  for(let i=0;i<q.slots.length;i++){
+    const [title,status,play,replay]=controlIds(i),r=q.slots[i];
+    $(title).textContent=roundType==="both"?(i===0?"Zang":"Roep"):(r?.type==="zang"?"Zang":"Roep");
+    $(status).textContent=r?"Tik op afspelen":"Geen opname beschikbaar";
+    $(play).disabled=!r;$(replay).disabled=!r;
+  }
   $("audioHint").textContent="Tik op afspelen. Je kunt het fragment zo vaak beluisteren als je wilt.";
-  $("audioStatus").textContent="Klaar om af te spelen";
   $("feedback").hidden=true;$("feedback").replaceChildren();$("next").hidden=true;
   $("skipQuestion").hidden=false;
-  $("play").disabled=false;$("replay").disabled=false;
-  $("clip").src=q.recording.bestand;$("clip").load();audioButtons();
+  q.active=-1;audioButtons();
   updateFavorite(q.bird);
   $("answers").replaceChildren();
   for(const b of choicesFor(q.bird)){
@@ -216,7 +241,8 @@ function answer(b,btn){
   stats[right.id]??={seen:0,correct:0};stats[right.id].seen++;if(ok)stats[right.id].correct++;save();
   document.querySelectorAll(".answer").forEach(x=>{x.disabled=true;if(Number(x.dataset.id)===right.id)x.classList.add("correct");});
   if(!ok)btn.classList.add("wrong");
-  $("feedback").append(node("strong",ok?"Helemaal goed!":"Helaas, dat is niet juist."),node("p","Dit is de "+right.name+" ("+current.recording.type+")."),external(vogelLink(right),"Bekijk "+right.name+" bij Vogelbescherming ↗"),audioCredit(current.recording));
+  $("feedback").append(node("strong",ok?"Helemaal goed!":"Helaas, dat is niet juist."),node("p","Dit is de "+right.name+"."),external(vogelLink(right),"Bekijk "+right.name+" bij Vogelbescherming ↗"));
+  for(const r of current.slots.filter(Boolean))$("feedback").append(audioCredit(r));
   $("feedback").hidden=false;$("skipQuestion").hidden=true;$("next").hidden=false;
   $("next").textContent=idx===queue.length-1?"Bekijk resultaat →":"Volgende vraag →";
   $("progressBar").style.width=((idx+1)/queue.length*100)+"%";totals();
@@ -266,10 +292,11 @@ async function init(){
   a.addEventListener("play",()=>{audioButtons();audioTime();});
   a.addEventListener("pause",audioButtons);a.addEventListener("ended",audioButtons);
   a.addEventListener("timeupdate",audioTime);a.addEventListener("loadedmetadata",audioTime);
-  a.addEventListener("error",()=>{if(current){$("audioStatus").textContent="Opname niet beschikbaar";$("audioHint").textContent="Tik opnieuw op afspelen of sla de vraag over.";audioButtons();}});
+  a.addEventListener("error",()=>{if(current&&current.active>=0){$(controlIds(current.active)[1]).textContent="Opname niet beschikbaar";$("audioHint").textContent="Tik opnieuw op afspelen of sla de vraag over.";audioButtons();}});
   $("mode").onchange=refreshHome;$("soundMode").onchange=refreshHome;$("category").onchange=refreshHome;
   $("start").onclick=()=>{skipped=0;start();};
-  $("play").onclick=()=>toggleAudio(false);$("replay").onclick=()=>toggleAudio(true);
+  $("play").onclick=()=>toggleAudio(0,false);$("replay").onclick=()=>toggleAudio(0,true);
+  $("playAlt").onclick=()=>toggleAudio(1,false);$("replayAlt").onclick=()=>toggleAudio(1,true);
   $("next").onclick=()=>advance(false);$("skipQuestion").onclick=()=>advance(true);
   $("exit").onclick=goHome;
   $("fav").onclick=()=>{if(current){changeFavorite(current.bird);updateFavorite(current.bird);}};

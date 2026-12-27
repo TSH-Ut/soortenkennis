@@ -1,5 +1,5 @@
 "use strict";
-const VERSION="2.0.0";
+const VERSION="3.0.0-20261227_170510_613646";
 const PREFIX="vogelgeluiden-"+self.registration.scope+"-";
 const CACHE=PREFIX+VERSION;
 const shell=["./","./index.html","./style.css?v="+VERSION,"./app.js?v="+VERSION,"./birds.json?v="+VERSION,"./recordings.json?v="+VERSION,"./manifest.webmanifest","./audio_credits.csv"];
@@ -9,11 +9,7 @@ self.addEventListener("install",event=>{
   event.waitUntil((async()=>{
     const cache=await caches.open(CACHE);
     await cache.addAll(shell.map(p=>new Request(scoped(p),{cache:"reload"})));
-    const records=await (await cache.match(scoped("./recordings.json?v="+VERSION))).json();
-    // Try precaching audio for offline practice; inability to cache one does not block the app update.
-    for(const r of records){
-      try{await cache.add(new Request(scoped(r.bestand),{cache:"reload"}));}catch{}
-    }
+    // Bij 51 soorten geen honderden MB vooraf cachen; audio wordt op verzoek geladen.
     await self.skipWaiting();
   })());
 });
