@@ -2,32 +2,44 @@
   {
     "id": 1,
     "name": "Merel",
-    "category": "Tuinvogels"
+    "category": "Tuinvogels",
+    "scientificName": "Turdus merula",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/merel"
   },
   {
     "id": 2,
     "name": "Zanglijster",
-    "category": "Tuinvogels"
+    "category": "Tuinvogels",
+    "scientificName": "Turdus philomelos",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/zanglijster"
   },
   {
     "id": 3,
     "name": "Roodborst",
-    "category": "Tuinvogels"
+    "category": "Tuinvogels",
+    "scientificName": "Erithacus rubecula",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/roodborst"
   },
   {
     "id": 4,
     "name": "Koolmees",
-    "category": "Tuinvogels"
+    "category": "Tuinvogels",
+    "scientificName": "Parus major",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/koolmees"
   },
   {
     "id": 5,
     "name": "Pimpelmees",
-    "category": "Tuinvogels"
+    "category": "Tuinvogels",
+    "scientificName": "Cyanistes caeruleus",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/pimpelmees"
   },
   {
     "id": 6,
     "name": "Huismus",
-    "category": "Tuinvogels"
+    "category": "Tuinvogels",
+    "scientificName": "Passer domesticus",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/huismus"
   },
   {
     "id": 7,
@@ -37,7 +49,9 @@
   {
     "id": 8,
     "name": "Vink",
-    "category": "Tuinvogels"
+    "category": "Tuinvogels",
+    "scientificName": "Fringilla coelebs",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/vink"
   },
   {
     "id": 9,
@@ -52,11 +66,13 @@
   {
     "id": 11,
     "name": "Winterkoning",
-    "category": "Bos en struweel"
+    "category": "Bos en struweel",
+    "scientificName": "Troglodytes troglodytes",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/winterkoning"
   },
   {
     "id": 12,
-    "name": "zwartkop",
+    "name": "Zwartkop",
     "category": "Bos en struweel"
   },
   {
@@ -97,7 +113,9 @@
   {
     "id": 20,
     "name": "Ekster",
-    "category": "Bos en struweel"
+    "category": "Bos en struweel",
+    "scientificName": "Pica pica",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/ekster"
   },
   {
     "id": 21,
@@ -166,7 +184,7 @@
   },
   {
     "id": 34,
-    "name": "blauwe reiger",
+    "name": "Blauwe reiger",
     "category": "Watervogels"
   },
   {
@@ -248,5 +266,12 @@
     "id": 50,
     "name": "IJsvogel",
     "category": "Overige"
+  },
+  {
+    "id": 51,
+    "name": "Houtduif",
+    "category": "Tuinvogels",
+    "scientificName": "Columba palumbus",
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/houtduif"
   }
 ]

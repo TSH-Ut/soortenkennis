@@ -3,35 +3,37 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#173d35"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css?v=2.0.0">
 <title>Vogelgeluiden leren</title>
 </head>
 <body>
 <header><div class="brand">🐦 <span>Vogelgeluiden</span></div><button id="install" class="ghost" hidden>Installeer</button></header>
 <main>
 <section id="home" class="screen">
-  <p class="eyebrow">JOUW PERSOONLIJKE VOGELGIDS</p><h1>Leer vogels herkennen<br>aan hun geluid.</h1>
-  <p class="muted">Oefen met 50 algemene Nederlandse vogelsoorten.</p>
+  <h1>Leer vogels herkennen<br>aan hun geluid.</h1>
+  <p class="muted" id="availability">Vogelgeluiden laden…</p>
   <div class="stats"><div><strong id="totalAnswered">0</strong><span>beantwoord</span></div><div><strong id="accuracy">—</strong><span>goed</span></div><div><strong id="favCount">0</strong><span>favorieten</span></div></div>
   <div class="panel"><h2>Start een quiz</h2><label for="mode">Oefenmodus</label><select id="mode"><option value="all">Alle vogels – willekeurig</option><option value="category">Per categorie</option><option value="mistakes">Mijn fouten opnieuw</option><option value="favorites">Mijn favorieten</option></select>
+  <label for="soundMode">Geluidstype</label><select id="soundMode"><option value="mixed">Zang en roep</option><option value="zang">Alleen zang</option><option value="roep">Alleen roep</option></select>
   <div id="categoryWrap" hidden><label for="category">Categorie</label><select id="category"></select></div>
   <label for="difficulty">Moeilijkheid</label><select id="difficulty"><option value="easy">Makkelijk – 3 antwoordopties</option><option value="normal" selected>Normaal – 4 antwoordopties</option><option value="hard">Moeilijk – 4 vergelijkbare opties</option></select>
-  <button id="start" class="primary">Start quiz <span>→</span></button></div>
+  <p id="quizAvailability" class="hint" role="status">Even laden…</p><button id="start" class="primary" disabled>Start quiz <span>→</span></button></div>
   <div class="quick"><button id="libraryBtn">Vogelbibliotheek</button><button id="progressBtn">Mijn voortgang</button></div>
 </section>
 <section id="quiz" class="screen" hidden>
   <div class="quizTop"><button id="exit" class="ghost">← Stoppen</button><span id="counter">Vraag 1</span><button id="fav" class="ghost" aria-label="Favoriet">☆</button></div>
   <div class="progress"><div id="progressBar"></div></div>
-  <p class="eyebrow">LUISTER GOED</p><h1>Welke vogel hoor je?</h1>
-  <div class="audioCard"><div class="soundIcon">♫</div><div class="audioText"><strong id="audioTitle">Vogelgeluid</strong><span id="audioStatus">Zoek een opname om te beluisteren</span></div><button id="play" class="play" disabled>▶</button></div>
-  <p class="hint" id="audioHint">De eerste keer wordt een geluidsopname opgehaald. Internet is hiervoor nodig.</p>
+  <h1>Welke vogel hoor je?</h1>
+  <div class="audioCard"><div class="soundIcon">♫</div><div class="audioText"><strong id="audioTitle">Vogelgeluid</strong><span id="audioStatus" role="status">Tik op afspelen</span></div><button id="replay" class="ghost replay" aria-label="Vanaf het begin afspelen" disabled>↺</button><button id="play" class="play" aria-label="Afspelen" disabled>▶</button></div>
+  <audio id="clip" preload="none" hidden></audio><p class="hint" id="audioHint">Speel het fragment zo vaak af als je wilt.</p>
   <div id="answers" class="answers"></div>
-  <div id="feedback" class="feedback" hidden></div>
+  <div id="feedback" class="feedback" aria-live="polite" hidden></div>
+  <button id="skipQuestion" class="secondary" hidden>Vraag overslaan</button>
   <button id="next" class="primary" hidden>Volgende vraag →</button>
 </section>
 <section id="result" class="screen" hidden><p class="eyebrow">QUIZ AFGEROND</p><h1>Goed geoefend!</h1><div class="resultScore"><strong id="score">0/0</strong><span id="scoreText">Je resultaat</span></div><div class="panel"><h2>Deze ronde</h2><p id="resultDetail"></p></div><button id="again" class="primary">Nog een ronde</button><button id="homeFromResult" class="secondary">Terug naar start</button></section>
-<section id="library" class="screen" hidden><button class="ghost backHome">← Terug</button><p class="eyebrow">50 SOORTEN</p><h1>Vogelbibliotheek</h1><input id="searchBird" placeholder="Zoek een vogel…" type="search"><div id="birdList" class="birdList"></div></section>
+<section id="library" class="screen" hidden><button class="ghost backHome">← Terug</button><p class="eyebrow" id="libraryCount"></p><h1>Vogelbibliotheek</h1><input id="searchBird" aria-label="Zoek een vogel" placeholder="Zoek een vogel…" type="search"><p class="hint">Soorten zonder geluidsopname blijven beschikbaar in de gids. <a href="audio_credits.csv" download>Alle audiobronnen (CSV)</a></p><div id="birdList" class="birdList"></div></section>
 <section id="progress" class="screen" hidden><button class="ghost backHome">← Terug</button><p class="eyebrow">JOUW RESULTATEN</p><h1>Voortgang</h1><div class="stats"><div><strong id="pAnswered">0</strong><span>beantwoord</span></div><div><strong id="pCorrect">0%</strong><span>goed</span></div><div><strong id="pMistakes">0</strong><span>fouten</span></div></div><h2>Soorten om te herhalen</h2><div id="mistakeList" class="birdList"></div></section>
-</main><footer>Persoonlijke oefenapp · Geluiden en afbeeldingen worden van externe bronnen geladen.</footer>
-<script src="app.js"></script>
+</main><footer>Vogelgeluiden 2.0 · Audio: Xeno-canto · Foto’s: Wikimedia Commons (online)</footer>
+<script src="app.js?v=2.0.0"></script>
 </body></html>
