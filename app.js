@@ -1,5 +1,5 @@
 "use strict";
-const VERSION = "3.0.0-20261227_170510_613646";
+const VERSION = "3.1.0-20261227181407417200";
 const $ = id => document.getElementById(id);
 let birds=[], recordings=[], byBird=new Map(), queue=[], idx=0, score=0, selected=false;
 let current=null, questionToken=0, deferredPrompt=null, ready=false;
@@ -145,6 +145,8 @@ async function fetchJSON(url,timeout=10000){
   try{const r=await fetch(url,{signal:controller.signal});if(!r.ok)throw Error("HTTP "+r.status);return await r.json();}finally{clearTimeout(timer);}
 }
 async function findPhoto(b){
+  // Lokale foto heeft voorrang.
+  if(b.photo&&/^photos\/[a-z0-9_-]+\.(jpg|jpeg|png|webp)$/.test(b.photo.url))return b.photo;
   if(photoCache.has(b.id))return photoCache.get(b.id);
   const promise=(async()=>{
     try{
@@ -178,10 +180,12 @@ function photoFor(b,frame,placeholder,credits,token){
       placeholder.hidden=true;img.hidden=false;
       credits.replaceChildren(node("summary","Fotobron"),node("span",p.author+" · "),external(p.license,p.licenseName),node("span"," · "),external(p.source,"Bestand op Commons"));
       if(p.credit&&p.credit!==p.author)credits.append(node("div",p.credit));
+      if(p.title)credits.append(node("div",p.title));
+      if(p.changes)credits.append(node("div",p.changes));
       credits.hidden=false;
     };
     img.onerror=()=>{img.remove();placeholder.hidden=false;credits.hidden=true;};
-    img.hidden=true;frame.append(img);img.src=p.url;
+    img.hidden=false;placeholder.hidden=true;frame.append(img);img.src=p.url;
   });
 }
 function renderQuestion(){

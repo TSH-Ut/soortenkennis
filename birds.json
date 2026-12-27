@@ -11,42 +11,102 @@
     "name": "Zanglijster",
     "category": "Tuinvogels",
     "scientificName": "Turdus philomelos",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/zanglijster"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/zanglijster",
+    "photo": {
+      "title": "A lone Song Thrush - geograph.org.uk - 1162637.jpg",
+      "author": "jenny gilleland",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "licenseName": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:A_lone_Song_Thrush_-_geograph.org.uk_-_1162637.jpg",
+      "credit": "From geograph.org.uk",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/02-zanglijster-97eab37737.jpg"
+    }
   },
   {
     "id": 3,
     "name": "Roodborst",
     "category": "Tuinvogels",
     "scientificName": "Erithacus rubecula",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/roodborst"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/roodborst",
+    "photo": {
+      "title": "2018-12-04 Roodborst.jpg",
+      "author": "TheoGeen",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseName": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2018-12-04_Roodborst.jpg",
+      "credit": "Own work",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/03-roodborst-8b9c34238a.jpg"
+    }
   },
   {
     "id": 4,
     "name": "Koolmees",
     "category": "Tuinvogels",
     "scientificName": "Parus major",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/koolmees"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/koolmees",
+    "photo": {
+      "title": "Parus major m.jpg",
+      "author": "Sławek Staszczuk",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseName": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Parus_major_m.jpg",
+      "credit": "Own work",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/04-koolmees-2344e7c3d7.jpg"
+    }
   },
   {
     "id": 5,
     "name": "Pimpelmees",
     "category": "Tuinvogels",
     "scientificName": "Cyanistes caeruleus",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/pimpelmees"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/pimpelmees",
+    "photo": {
+      "title": "1024 Blaumeise-1492.jpg",
+      "author": "Hedwig Storch",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseName": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:1024_Blaumeise-1492.jpg",
+      "credit": "Own work",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/05-pimpelmees-c269627d91.jpg"
+    }
   },
   {
     "id": 6,
     "name": "Huismus",
     "category": "Tuinvogels",
     "scientificName": "Passer domesticus",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/huismus"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/huismus",
+    "photo": {
+      "title": "Gråsparv - (Passer domesticus) - Ystad-2025.jpg",
+      "author": "Foto: Jonn Leffmann",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseName": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gr%C3%A5sparv_-_(Passer_domesticus)_-_Ystad-2025.jpg",
+      "credit": "Foto: Jonn Leffmann / Wikipedia · Own work",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/06-huismus-230eb9187f.jpg"
+    }
   },
   {
     "id": 7,
     "name": "Heggenmus",
     "category": "Tuinvogels",
     "scientificName": "Prunella modularis",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/heggenmus"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/heggenmus",
+    "photo": {
+      "title": "Dunnock (Prunella modularis) - geograph.org.uk - 1483010.jpg",
+      "author": "Christine Matthews",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "licenseName": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dunnock_(Prunella_modularis)_-_geograph.org.uk_-_1483010.jpg",
+      "credit": "From geograph.org.uk",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/07-heggenmus-f467bbbf2a.jpg"
+    }
   },
   {
     "id": 8,
@@ -60,14 +120,34 @@
     "name": "Groenling",
     "category": "Tuinvogels",
     "scientificName": "Chloris chloris",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/groenling"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/groenling",
+    "photo": {
+      "title": "Carduelis chloris 2 (Marek Szczepanek).jpg",
+      "author": "Marek Szczepanek",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseName": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Carduelis_chloris_2_(Marek_Szczepanek).jpg",
+      "credit": "Own work",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/09-groenling-02ebc9b899.jpg"
+    }
   },
   {
     "id": 10,
     "name": "Putter",
     "category": "Tuinvogels",
     "scientificName": "Carduelis carduelis",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/putter"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/putter",
+    "photo": {
+      "title": "Carduelis carduelis 1 (Marek Szczepanek) (cropped).jpg",
+      "author": "Marek Szczepanek",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseName": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Carduelis_carduelis_1_(Marek_Szczepanek)_(cropped).jpg",
+      "credit": "Own work",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/10-putter-f371efc92d.jpg"
+    }
   },
   {
     "id": 11,
@@ -81,7 +161,17 @@
     "name": "Zwartkop",
     "category": "Bos en struweel",
     "scientificName": "Sylvia atricapilla",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/zwartkop"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/zwartkop",
+    "photo": {
+      "title": "Sylvia atricapilla -Lullington Heath, East Sussex, England -male-8.jpg",
+      "author": "Ron Knight from Seaford, East Sussex, United Kingdom",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "licenseName": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sylvia_atricapilla_-Lullington_Heath,_East_Sussex,_England_-male-8.jpg",
+      "credit": "Blackcap Uploaded by snowmanradio",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/12-zwartkop-05a01c4e8b.jpg"
+    }
   },
   {
     "id": 13,
@@ -95,56 +185,136 @@
     "name": "Fitis",
     "category": "Bos en struweel",
     "scientificName": "Phylloscopus trochilus",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/fitis"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/fitis",
+    "photo": {
+      "title": "Birds of Sweden 2016 28.jpg",
+      "author": "Bengt Nyman",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseName": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Birds_of_Sweden_2016_28.jpg",
+      "credit": "Own work",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/14-fitis-4503a06af9.jpg"
+    }
   },
   {
     "id": 15,
     "name": "Grote bonte specht",
     "category": "Bos en struweel",
     "scientificName": "Dendrocopos major",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/grote-bonte-specht"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/grote-bonte-specht",
+    "photo": {
+      "title": "Grote bonte specht.JPG",
+      "author": "Usitea",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseName": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Grote_bonte_specht.JPG",
+      "credit": "Own work",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/15-grote-bonte-specht-7eaa9159e3.jpg"
+    }
   },
   {
     "id": 16,
     "name": "Groene specht",
     "category": "Bos en struweel",
     "scientificName": "Picus viridis",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/groene-specht"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/groene-specht",
+    "photo": {
+      "title": "Green Woodpecker (Picus viridis) - geograph.org.uk - 1195621.jpg",
+      "author": "Christine Matthews",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "licenseName": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Green_Woodpecker_(Picus_viridis)_-_geograph.org.uk_-_1195621.jpg",
+      "credit": "From geograph.org.uk",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/16-groene-specht-9070af3114.jpg"
+    }
   },
   {
     "id": 17,
     "name": "Boomklever",
     "category": "Bos en struweel",
     "scientificName": "Sitta europaea",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/boomklever"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/boomklever",
+    "photo": {
+      "title": "Sitta europaea wildlife 2 1.jpg",
+      "author": "Paweł Kuźniar",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseName": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sitta_europaea_wildlife_2_1.jpg",
+      "credit": "File:Sitta europaea wildlife 2.jpg",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/17-boomklever-ca0833b44b.jpg"
+    }
   },
   {
     "id": 18,
     "name": "Boomkruiper",
     "category": "Bos en struweel",
     "scientificName": "Certhia brachydactyla",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/boomkruiper"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/boomkruiper",
+    "photo": {
+      "title": "Short-toed Treecreeper (Certhia brachydactyla)cropped.jpg",
+      "author": "derivative work: Jimfbleak ( talk ) Short-toed_Treecreeper_(Certhia_brachydactyla).jpg : א (Aleph)",
+      "license": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "licenseName": "CC BY-SA 2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Short-toed_Treecreeper_(Certhia_brachydactyla)cropped.jpg",
+      "credit": "Short-toed_Treecreeper_(Certhia_brachydactyla).jpg",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/18-boomkruiper-7559ff4fbb.jpg"
+    }
   },
   {
     "id": 19,
     "name": "Gaai",
     "category": "Bos en struweel",
     "scientificName": "Garrulus glandarius",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/gaai"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/gaai",
+    "photo": {
+      "title": "Сойка - Jay ( Garrulus glandarius ) (6102451769).jpg",
+      "author": "Tatters ✾",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "licenseName": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BE%D0%B9%D0%BA%D0%B0_-_Jay_(_Garrulus_glandarius_)_(6102451769).jpg",
+      "credit": "Сойка - Jay ( Garrulus glandarius )",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/19-gaai-948bf0e1e4.jpg"
+    }
   },
   {
     "id": 20,
     "name": "Ekster",
     "category": "Bos en struweel",
     "scientificName": "Pica pica",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/ekster"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/ekster",
+    "photo": {
+      "title": "Ekster-1 (28031980363).jpg",
+      "author": "yves hoebeke",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "licenseName": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ekster-1_(28031980363).jpg",
+      "credit": "ekster-1.jpg",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/20-ekster-65e2712696.jpg"
+    }
   },
   {
     "id": 21,
     "name": "Kievit",
     "category": "Weidevogels",
     "scientificName": "Vanellus vanellus",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/kievit"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/kievit",
+    "photo": {
+      "title": "Vanellus vanellus mobbing Circus aeruginosus.jpg",
+      "author": "sootyskye",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "licenseName": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Vanellus_vanellus_mobbing_Circus_aeruginosus.jpg",
+      "credit": "Mobbed",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/21-kievit-79a2218f51.jpg"
+    }
   },
   {
     "id": 22,
@@ -158,42 +328,102 @@
     "name": "Scholekster",
     "category": "Weidevogels",
     "scientificName": "Haematopus ostralegus",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/scholekster"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/scholekster",
+    "photo": {
+      "title": "Haematopus ostralegus distr.png",
+      "author": "Andreas Trepte",
+      "license": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "licenseName": "CC BY-SA 2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Haematopus_ostralegus_distr.png",
+      "credit": "Own work",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/23-scholekster-c8c3c7ffd1.png"
+    }
   },
   {
     "id": 24,
     "name": "Tureluur",
     "category": "Weidevogels",
     "scientificName": "Tringa totanus",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/tureluur"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/tureluur",
+    "photo": {
+      "title": "Archibebe común (Tringa tonatus) (4141165604).jpg",
+      "author": "Juan Emilio from Las Palmas de Gran Canaria, España",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "licenseName": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Archibebe_com%C3%BAn_(Tringa_tonatus)_(4141165604).jpg",
+      "credit": "Archibebe común (Tringa tonatus) Uploaded by tm",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/24-tureluur-b67264965f.jpg"
+    }
   },
   {
     "id": 25,
     "name": "Wulp",
     "category": "Weidevogels",
     "scientificName": "Numenius arquata",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/wulp"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/wulp",
+    "photo": {
+      "title": "3 wulpen in de sneeuw.jpg",
+      "author": "Peter van der Sluijs",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseName": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:3_wulpen_in_de_sneeuw.jpg",
+      "credit": "Own work",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/25-wulp-59086ce85b.jpg"
+    }
   },
   {
     "id": 26,
     "name": "Gele kwikstaart",
     "category": "Weidevogels",
     "scientificName": "Motacilla flava",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/gele-kwikstaart"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/gele-kwikstaart",
+    "photo": {
+      "title": "Gele-kwikstaart-dombrowskii-1 (28363623420).jpg",
+      "author": "yves hoebeke",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "licenseName": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gele-kwikstaart-dombrowskii-1_(28363623420).jpg",
+      "credit": "gele-kwikstaart-dombrowskii-1.jpg",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/26-gele-kwikstaart-4b33400b61.jpg"
+    }
   },
   {
     "id": 27,
     "name": "Veldleeuwerik",
     "category": "Weidevogels",
     "scientificName": "Alauda arvensis",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/veldleeuwerik"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/veldleeuwerik",
+    "photo": {
+      "title": "A skylark (Alauda arvensis) - geograph.org.uk - 1303074.jpg",
+      "author": "Evelyn Simak",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "licenseName": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:A_skylark_(Alauda_arvensis)_-_geograph.org.uk_-_1303074.jpg",
+      "credit": "From geograph.org.uk",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/27-veldleeuwerik-9d20320a9c.jpg"
+    }
   },
   {
     "id": 28,
     "name": "Graspieper",
     "category": "Weidevogels",
     "scientificName": "Anthus pratensis",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/graspieper"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/graspieper",
+    "photo": {
+      "title": "Anthus pratensis 1.jpg",
+      "author": "Neil Phillips from uk",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "licenseName": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Anthus_pratensis_1.jpg",
+      "credit": "meadow pipit",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/28-graspieper-d79d5d6f49.jpg"
+    }
   },
   {
     "id": 29,
@@ -207,7 +437,17 @@
     "name": "Knobbelzwaan",
     "category": "Watervogels",
     "scientificName": "Cygnus olor",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/knobbelzwaan"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/knobbelzwaan",
+    "photo": {
+      "title": "Cygnus olor 2 (Marek Szczepanek).jpg",
+      "author": "Marek Szczepanek",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseName": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cygnus_olor_2_(Marek_Szczepanek).jpg",
+      "credit": "Own work",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/30-knobbelzwaan-8c9483992c.jpg"
+    }
   },
   {
     "id": 31,
@@ -221,7 +461,17 @@
     "name": "Waterhoen",
     "category": "Watervogels",
     "scientificName": "Gallinula chloropus",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/waterhoen"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/waterhoen",
+    "photo": {
+      "title": "Common Moorhen I IMG 2489.jpg",
+      "author": "J.M.Garg",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseName": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Common_Moorhen_I_IMG_2489.jpg",
+      "credit": "Own work",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/32-waterhoen-221e209cfc.jpg"
+    }
   },
   {
     "id": 33,
@@ -235,21 +485,51 @@
     "name": "Blauwe reiger",
     "category": "Watervogels",
     "scientificName": "Ardea cinerea",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/blauwe-reiger"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/blauwe-reiger",
+    "photo": {
+      "title": "Ardea cinerea (165455223).jpg",
+      "author": "Thomas Roessler",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseName": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ardea_cinerea_(165455223).jpg",
+      "credit": "Imported from 500px ( archived version ) by the Archive Team . ( detail page )",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/34-blauwe-reiger-8331fa69cf.jpg"
+    }
   },
   {
     "id": 35,
     "name": "Aalscholver",
     "category": "Watervogels",
     "scientificName": "Phalacrocorax carbo",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/aalscholver"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/aalscholver",
+    "photo": {
+      "title": "Cormorant (Phalacrocorax carbo) (12).JPG",
+      "author": "Ken Billington",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseName": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cormorant_(Phalacrocorax_carbo)_(12).JPG",
+      "credit": "Own work",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/35-aalscholver-c4c2808d23.jpg"
+    }
   },
   {
     "id": 36,
     "name": "Kokmeeuw",
     "category": "Watervogels",
     "scientificName": "Chroicocephalus ridibundus",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/kokmeeuw"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/kokmeeuw",
+    "photo": {
+      "title": "Bird of Amsterdam.jpg",
+      "author": "Lakshita Soni",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseName": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bird_of_Amsterdam.jpg",
+      "credit": "Own work",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/36-kokmeeuw-664dafdf2c.jpg"
+    }
   },
   {
     "id": 37,
@@ -263,49 +543,119 @@
     "name": "Buizerd",
     "category": "Roofvogels en uilen",
     "scientificName": "Buteo buteo",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/buizerd"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/buizerd",
+    "photo": {
+      "title": "Buteo buteo 5 (Marek Szczepanek).jpg",
+      "author": "Marek Szczepanek",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseName": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Buteo_buteo_5_(Marek_Szczepanek).jpg",
+      "credit": "This illustration was made by Marek Szczepanek . If you are interested in high resolution pictures, please contact author in order to negotiate condition of use. More pictures can be found on here and in the gallery www.naturephotos.com.pl info@naturephotos.com.pl marek458@wp.pl Jeśli jesteś zainteresowany zdjęciami w wysokiej rozdzielczości, skontaktuj się z autorem w celu negocjacji warunków używania lub zakupu. Więcej zdjęć autora dostępnych jest tutaj oraz na stronie www.naturephotos.com.pl",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/38-buizerd-6ef2df736c.jpg"
+    }
   },
   {
     "id": 39,
     "name": "Torenvalk",
     "category": "Roofvogels en uilen",
     "scientificName": "Falco tinnunculus",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/torenvalk"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/torenvalk",
+    "photo": {
+      "title": "A kestrel at Jedburgh Deer and Farm Park - geograph.org.uk - 3531771.jpg",
+      "author": "Walter Baxter",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "licenseName": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:A_kestrel_at_Jedburgh_Deer_and_Farm_Park_-_geograph.org.uk_-_3531771.jpg",
+      "credit": "A kestrel at Jedburgh Deer and Farm Park by Walter Baxter · Geograph Britain and Ireland",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/39-torenvalk-4c2fac1b6a.jpg"
+    }
   },
   {
     "id": 40,
     "name": "Sperwer",
     "category": "Roofvogels en uilen",
     "scientificName": "Accipiter nisus",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/sperwer"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/sperwer",
+    "photo": {
+      "title": "Accipiter nisus 1 (Bohuš Číčel).jpg",
+      "author": "Bohuš Číčel ( https://www.flickr.com/photos/bcicel/ )",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseName": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Accipiter_nisus_1_(Bohu%C5%A1_%C4%8C%C3%AD%C4%8Del).jpg",
+      "credit": "Own work",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/40-sperwer-6e461f34fa.jpg"
+    }
   },
   {
     "id": 41,
     "name": "Bosuil",
     "category": "Roofvogels en uilen",
     "scientificName": "Strix aluco",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/bosuil"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/bosuil",
+    "photo": {
+      "title": "Strix aluco 3 (Martin Mecnarowski).jpg",
+      "author": "Martin Mecnarowski ( http://www.photomecan.eu/ )",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseName": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Strix_aluco_3_(Martin_Mecnarowski).jpg",
+      "credit": "Own work",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/41-bosuil-200f742b4e.jpg"
+    }
   },
   {
     "id": 42,
     "name": "Ransuil",
     "category": "Roofvogels en uilen",
     "scientificName": "Asio otus",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/ransuil"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/ransuil",
+    "photo": {
+      "title": "Long-eared Owl - Kisjuszallas - Hungary S4E0920 (15671750198).jpg",
+      "author": "Francesco Veronesi from Italy",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "licenseName": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Long-eared_Owl_-_Kisjuszallas_-_Hungary_S4E0920_(15671750198).jpg",
+      "credit": "Long-eared Owl - Kisjuszallas - Hungary_S4E0920",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/42-ransuil-5011e109d4.jpg"
+    }
   },
   {
     "id": 43,
     "name": "Koekoek",
     "category": "Overige",
     "scientificName": "Cuculus canorus",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/koekoek"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/koekoek",
+    "photo": {
+      "title": "Common Cuckoo (Cuculus canorus) (8079424957).jpg",
+      "author": "Ron Knight from Seaford, East Sussex, United Kingdom",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "licenseName": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Common_Cuckoo_(Cuculus_canorus)_(8079424957).jpg",
+      "credit": "Common Cuckoo (Cuculus canorus)",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/43-koekoek-b6331423f3.jpg"
+    }
   },
   {
     "id": 44,
     "name": "Gierzwaluw",
     "category": "Overige",
     "scientificName": "Apus apus",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/gierzwaluw"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/gierzwaluw",
+    "photo": {
+      "title": "Apus apus cm01.jpg",
+      "author": "Tomasz Kuran aka Meteor2017",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseName": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Apus_apus_cm01.jpg",
+      "credit": "Photo taken by Meteor2017",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/44-gierzwaluw-26ce781333.jpg"
+    }
   },
   {
     "id": 45,
@@ -319,41 +669,101 @@
     "name": "Huiszwaluw",
     "category": "Overige",
     "scientificName": "Delichon urbicum",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/huiszwaluw"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/huiszwaluw",
+    "photo": {
+      "title": "Delichon urbica by itu.jpg",
+      "author": "Itu",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseName": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Delichon_urbica_by_itu.jpg",
+      "credit": "Own work",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/46-huiszwaluw-3b45dae948.jpg"
+    }
   },
   {
     "id": 47,
     "name": "Kauw",
     "category": "Overige",
     "scientificName": "Coloeus monedula",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/kauw"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/kauw",
+    "photo": {
+      "title": "2017-07. Птицы Донецка 08.jpg",
+      "author": "Andrey Butko",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseName": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2017-07._%D0%9F%D1%82%D0%B8%D1%86%D1%8B_%D0%94%D0%BE%D0%BD%D0%B5%D1%86%D0%BA%D0%B0_08.jpg",
+      "credit": "Andrew Butko · Own work",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/47-kauw-00c6f1012d.jpg"
+    }
   },
   {
     "id": 48,
     "name": "Spreeuw",
     "category": "Overige",
     "scientificName": "Sturnus vulgaris",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/spreeuw"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/spreeuw",
+    "photo": {
+      "title": "Common Starling (Sturnus vulgaris) - Utsira, Norway 2021-08-06.jpg",
+      "author": "Ryan Hodnett",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseName": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Common_Starling_(Sturnus_vulgaris)_-_Utsira,_Norway_2021-08-06.jpg",
+      "credit": "Own work",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/48-spreeuw-008249b4e9.jpg"
+    }
   },
   {
     "id": 49,
     "name": "Nachtegaal",
     "category": "Overige",
     "scientificName": "Luscinia megarhynchos",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/nachtegaal"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/nachtegaal",
+    "photo": {
+      "title": "Nachtigall (Luscinia megarhynchos)-2.jpg",
+      "author": "Nachtigall_(Luscinia_megarhynchos).jpg : J. Dietrich derivative work: Bogbumper ( talk )",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseName": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nachtigall_(Luscinia_megarhynchos)-2.jpg",
+      "credit": "Nachtigall_(Luscinia_megarhynchos).jpg",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/49-nachtegaal-c340f01f91.jpg"
+    }
   },
   {
     "id": 50,
     "name": "IJsvogel",
     "category": "Overige",
     "scientificName": "Alcedo atthis",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/ijsvogel"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/ijsvogel",
+    "photo": {
+      "title": "L7A1658Ijsvogelbraakbaljpg (cropped).jpg",
+      "author": "Maurice.dekens",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseName": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:L7A1658Ijsvogelbraakbaljpg_(cropped).jpg",
+      "credit": "Own work",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/50-ijsvogel-d1cf5bbace.jpg"
+    }
   },
   {
     "id": 51,
     "name": "Houtduif",
     "category": "Tuinvogels",
     "scientificName": "Columba palumbus",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/houtduif"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/houtduif",
+    "photo": {
+      "title": "A pigeon in the grass.JPG",
+      "author": "Peter van der Sluijs",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseName": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:A_pigeon_in_the_grass.JPG",
+      "credit": "Own work",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/51-houtduif-ae24521391.jpg"
+    }
   }
 ]

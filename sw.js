@@ -1,8 +1,8 @@
 "use strict";
-const VERSION="3.0.0-20261227_170510_613646";
+const VERSION="3.1.0-20261227181407417200";
 const PREFIX="vogelgeluiden-"+self.registration.scope+"-";
 const CACHE=PREFIX+VERSION;
-const shell=["./","./index.html","./style.css?v="+VERSION,"./app.js?v="+VERSION,"./birds.json?v="+VERSION,"./recordings.json?v="+VERSION,"./manifest.webmanifest","./audio_credits.csv"];
+const shell=["./","./index.html","./style.css?v="+VERSION,"./app.js?v="+VERSION,"./birds.json?v="+VERSION,"./recordings.json?v="+VERSION,"./manifest.webmanifest","./audio_credits.csv","./foto_credits.csv"];
 const scoped=path=>new URL(path,self.registration.scope).href;
 
 self.addEventListener("install",event=>{
@@ -41,7 +41,7 @@ async function ranged(response,header){
 }
 async function handle(request){
   const cache=await caches.open(CACHE);
-  const u=new URL(request.url),mp3=u.pathname.toLowerCase().endsWith(".mp3");
+  const u=new URL(request.url),mp3=u.pathname.toLowerCase().endsWith(".mp3"),photo=u.pathname.startsWith(new URL("./photos/",self.registration.scope).pathname);
   if(request.mode==="navigate"&&(u.pathname===new URL("./",self.registration.scope).pathname||u.pathname===new URL("./index.html",self.registration.scope).pathname)){
     // The complete shell is versioned together, avoiding mismatches with old app.js.
     const entry=await cache.match(scoped("./index.html"));
@@ -57,7 +57,7 @@ async function handle(request){
   }
   if(cached)return cached;
   const response=await fetch(request);
-  if(mp3&&response.status===200){try{await cache.put(request.url,response.clone());}catch{}}
+  if((mp3||photo)&&response.status===200){try{await cache.put(request.url,response.clone());}catch{}}
   return response;
 }
 self.addEventListener("fetch",event=>{
