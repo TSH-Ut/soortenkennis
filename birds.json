@@ -5,6 +5,16 @@
     "category": "Tuinvogels",
     "scientificName": "Turdus merula",
     "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/merel"
+    "photo": {
+      "title": "Common Blackbird with worm in its beak.jpg",
+      "author": "Andreas Trepte",
+      "license": "https://creativecommons.org/licenses/by-sa/2.5/deed.en",
+      "licenseName": "CC BY-SA 2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Common_Blackbird.jpg",
+      "credit": "Own work",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/01-merel.jpg"
+    }
   },
   {
     "id": 2,
@@ -113,7 +123,18 @@
     "name": "Vink",
     "category": "Tuinvogels",
     "scientificName": "Fringilla coelebs",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/vink"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/vink",
+    "photo": {
+      "title": "Fringilla_coelebs_chaffinch_male_edit2.jpg",
+      "author": "MichaelMaggs",
+      "license": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "licenseName": "CC BY-SA 2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Fringilla_coelebs_chaffinch_male_edit2.jpg",
+      "credit": "Own work",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/08-vink.jpg"
+    }
+
   },
   {
     "id": 9,
@@ -154,7 +175,17 @@
     "name": "Winterkoning",
     "category": "Bos en struweel",
     "scientificName": "Troglodytes troglodytes",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/winterkoning"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/winterkoning",
+    "photo": {
+      "title": "Eurasian_wren_(Troglodytes_troglodytes).jpg",
+      "author": "Alexis Lours",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseName": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Eurasian_wren_(Troglodytes_troglodytes).jpg",
+      "credit": "Own work",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/11-winterkoning.jpg"
+    }
   },
   {
     "id": 12,
@@ -178,7 +209,17 @@
     "name": "Tjiftjaf",
     "category": "Bos en struweel",
     "scientificName": "Phylloscopus collybita",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/tjiftjaf"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/tjiftjaf",
+    "photo": {
+      "title": "Common_Chiffchaff_2025_04_04_01.jpg",
+      "author": "Alexis Lours",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseName": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Common_Chiffchaff_2025_04_04_01.jpg",
+      "credit": "Own work",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/13-tjiftjaf.jpg"
+    }
   },
   {
     "id": 14,
@@ -321,7 +362,17 @@
     "name": "Grutto",
     "category": "Weidevogels",
     "scientificName": "Limosa limosa",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/grutto"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/grutto",
+    "photo": {
+      "title": "Black-tailed_Godwit_Uferschnepfe.jpg",
+      "author": "Andreas Trepte",
+      "license": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "licenseName": "CC BY-SA 2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Black-tailed_Godwit_Uferschnepfe.jpg",
+      "credit": "Own work",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/22-grutto.jpg"
+    }
   },
   {
     "id": 23,
@@ -330,14 +381,14 @@
     "scientificName": "Haematopus ostralegus",
     "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/scholekster",
     "photo": {
-      "title": "Haematopus ostralegus distr.png",
-      "author": "Andreas Trepte",
-      "license": "https://creativecommons.org/licenses/by-sa/2.5/",
-      "licenseName": "CC BY-SA 2.5",
-      "source": "https://commons.wikimedia.org/wiki/File:Haematopus_ostralegus_distr.png",
+      "title": "Austernfischer_Haematopus_ostralegus_Iceland_RB.png",
+      "author": "Richard Bartz",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseName": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Austernfischer_Haematopus_ostralegus_Iceland_RB.jpg",
       "credit": "Own work",
       "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
-      "url": "photos/23-scholekster-c8c3c7ffd1.png"
+      "url": "photos/23-scholekster.png"
     }
   },
   {
@@ -430,7 +481,17 @@
     "name": "Wilde eend",
     "category": "Watervogels",
     "scientificName": "Anas platyrhynchos",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/wilde-eend"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/wilde-eend",
+    "photo": {
+      "title": "Anas_platyrhynchos_male_female.jpg",
+      "author": "Richard Bartz",
+      "license": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "licenseName": "CC BY-SA 2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_male_female.jpg",
+      "credit": "Own work",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/29-wilde_eend.jpg"
+    }
   },
   {
     "id": 30,
@@ -454,7 +515,17 @@
     "name": "Meerkoet",
     "category": "Watervogels",
     "scientificName": "Fulica atra",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/meerkoet"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/meerkoet",
+    "photo": {
+      "title": "Fulica_atra_Bläshuhn_am_Adenauer_Weiher.jpg",
+      "author": "Duhon",
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "licenseName": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fulica_atra,_Bl%C3%A4sshuhn_am_Adenauer-Weiher.jpg",
+      "credit": "Own work",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/31-meerkoet.jpg"
+    }
   },
   {
     "id": 32,
@@ -478,7 +549,17 @@
     "name": "Fuut",
     "category": "Watervogels",
     "scientificName": "Podiceps cristatus",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/fuut"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/fuut",
+    "photo": {
+      "title": "Great_crested_grebe_2025_10_16_03.jpg",
+      "author": "Alexis Lours",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseName": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Great_crested_grebe_2025_10_16_03.jpg",
+      "credit": "Own work",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/32-waterhoen-221e209cfc.jpg"
+    }
   },
   {
     "id": 34,
@@ -536,7 +617,17 @@
     "name": "Visdief",
     "category": "Watervogels",
     "scientificName": "Sterna hirundo",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/visdief"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/visdief",
+    "photo": {
+      "title": "Common_tern_(Sterna_hirundo)_with_common_roach_(Rutilus_rutilus)_Haff_Reimich.jpg",
+      "author": "Charles J. Sharp",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseName": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Common_tern_(Sterna_hirundo)_with_common_roach_(Rutilus_rutilus)_Haff_Reimech.jpg",
+      "credit": "Own work",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/37-visdief.jpg"
+    }
   },
   {
     "id": 38,
@@ -662,7 +753,17 @@
     "name": "Boerenzwaluw",
     "category": "Overige",
     "scientificName": "Hirundo rustica",
-    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/boerenzwaluw"
+    "vogelbescherming": "https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/boerenzwaluw",
+    "photo": {
+      "title": "Hirundo_rustica_Ormoz.jpg",
+      "author": "Yerpo",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseName": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hirundo_rustica_Ormoz.jpg",
+      "credit": "Own work",
+      "changes": "Wikimedia-thumbnail (verkleinde versie); de kaart kan de randen bijsnijden.",
+      "url": "photos/45-boerenzwaluw.jpg"
+    }
   },
   {
     "id": 46,
